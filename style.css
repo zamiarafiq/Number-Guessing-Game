@@ -1,0 +1,73 @@
+body {
+  background: linear-gradient(135deg, #d2b48c, #c19a6b, #a67c52);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(10px);
+  width: 360px;
+  padding: 28px;
+  border-radius: 15px;
+  box-shadow: 0 0 16px #a67c5244;
+  border: 1px solid #ffffffaa;
+}
+
+h1 {
+  color: #4a3726;
+}
+
+#Instruction {
+  color: #5b4634;
+}
+
+#guessInput {
+  width: 90%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 2px solid #a67c52;
+  background: #ffffffcc;
+  color: #4a3726;
+}
+
+#guessInput:focus {
+  border-color: #8b683f;
+}
+
+button {
+  width: 130px;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  color: white;
+}
+
+/* Main Button */
+#check {
+  background: #a67c52;
+}
+
+#check:hover {
+  background: #8d6c48;
+}
+
+/* Restart */
+#restart {
+  background: #c19a6b;
+  display: none;
+}
+
+#restart:hover {
+  background: #ac8659;
+}
+
+#result {
+  color: #4a3726;
+  margin-top: 15px;
+  font-weight: 600;
+}
